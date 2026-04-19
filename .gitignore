@@ -1,0 +1,85 @@
+# ----------------------------
+# OS / editor
+# ----------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ----------------------------
+# Python backend
+# ----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.pyre/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+.ipynb_checkpoints/
+
+# Python packaging / build
+build/
+dist/
+site/
+.eggs/
+*.egg
+*.egg-info/
+
+# ----------------------------
+# Frontend (Vite / Node)
+# ----------------------------
+node_modules/
+frontend/node_modules/
+frontend/.vite/
+frontend/dist/
+frontend/coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ----------------------------
+# Environment and secrets
+# ----------------------------
+.env
+.env.*
+!.env.example
+!.env.sample
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# ----------------------------
+# Project data and artifacts
+# ----------------------------
+data/raw/
+outputs/
+!outputs/.gitkeep
+
+# Common geospatial sidecar artifacts
+*.aux.xml
+*.ovr
+
+# ----------------------------
+# Logs / temp
+# ----------------------------
+*.log
+logs/
+tmp/
+temp/

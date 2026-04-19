@@ -1,0 +1,14 @@
+fastapi
+httpx
+uvicorn
+numpy
+pandas
+rasterio
+geopandas
+shapely
+pyproj
+fiona
+scikit-learn
+tqdm
+Pillow
+python-multipart
